@@ -3,7 +3,7 @@ Python and R Fundamentals for Biological Data Analysis
 A side-by-side reference repository of common data manipulation, visualization, and statistical analysis tasks implemented in both Python and R, with example problems and solutions.
 
 Status:
-In active development. This repository is being built throughout 2026 as part of a computational immunology portfolio. Sections are added as the corresponding skills are developed across a 12-week Python + R learning plan. Target completion: August-September 2026.
+In active development. This repository is being built throughout 2026 as part of a computational immunology portfolio. Sections are added as the corresponding skills are developed across a 12-week Python + R learning plan. Target completion: August-September 2026. Until then, this README serves as a planning document for the project's scope and structure. Code, notebooks, and figures will be added as each stage of the analysis is completed.
 
 Purpose:
 Unlike the three project-based repositories in this portfolio, this repository serves as a reference library. Each notebook addresses a single task. For example, "load a CSV, filter rows, compute group summaries, and plot" implemented once in Python (pandas + matplotlib/seaborn) and once in R (tidyverse + ggplot2).
@@ -30,8 +30,9 @@ Background:
 I work as a Resource Technologist at the University of Pennsylvania's Institute for Immunology and Immune Health. This portfolio represents independent computational work undertaken in preparation for graduate study in molecular biotechnology.
 
 See also:
-cytometry-python
-cytometry-r
+
+cytometry-python ; 
+cytometry-r ; 
 integrated-cytometry-analysis
 
 License:
